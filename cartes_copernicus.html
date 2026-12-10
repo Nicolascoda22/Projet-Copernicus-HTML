@@ -10,11 +10,108 @@
     <main>
         <section id="top">
 
-            <h1>Créations de cartes de données océanographiques</h1>
-            <p>Présentation d'un projet de création de cartes de données sur python</p>
+            <h1>Présentation Projet Océanographique</h1>
+            <p>Présentation d'un projet de licence où j'ai téléchargé des données océanographqiue
+               sur le site du programme Copernicus et m'en suis servi  pour créer des figures
+            </p>
+
+            <p><a href="index.html">Pour plus d'information sur le programme Copernicus</a></p>
             
         </section>
 
+        <nav>
+            <ol>
+                <li><a href="#protocol">Protocol</a></li>
+                <li><a href="#résultats">Mes cartes</a></li>
+            </ol>
+
+        </nav>
+
+        <section id="protocol">
+            <h2>1. Protocol </h2>
+
+            <article>
+                <h3>1.1 Ce que j'ai créé</h3>
+
+                <p>J'ai créé des cartes de température des eaux de surface en Méditerranée au niveau de
+                   la Corse en utilisant les données du programme Copernicus.
+                </p>
+
+            </article>
+
+            <article>
+                <h3>1.2 Les données que j'ai utilisées</h3>
+
+                <p>J'ai utilisé 3 types de données de température de surface :</p>
+
+                <ul>
+                    <li>Données in situ</li>
+                    <li>Données satellites</li>
+                    <li>Données de modèles numériques</li>
+                </ul>
+
+                <p>En océanographie, il existe de nombreux algorithmes contenant plusieurs équations
+                   représentant les focntionnement biologiques, chimiques et physique des océans.
+                   C'est ce qu'on appelle des modèles numériques. Grâce à ces modèles, il est possible
+                   d'obtenir des données plutôt représentatives de la réalité (un modèle ne sera jamais
+                   la représentation exacte de la réalité) d'une zone océanique difficile d'accès.
+                   Il est même possible grâce à un modèle de produire des informations sur l'état de 
+                   l'océan dans un futur proche  
+                </p>
+
+                <p>Puisque les données sur Copernicus sont en libre accès, J'ai téléchargé des données
+                   pour la période allant de <time datetime="2019-09">09/2019</time> à 
+                   <time datetime="2021-09">09/2021</time> pour chaque type de données
+                </p>
+            </article>
+
+            <article>
+                <h3>1.3 Mon programme</h3>
+
+                <p>
+                    Ensuite, j'ai crée une programme python qui ouvre chaque fichier en ayant recourt à
+                    la bibliothèque xarray. Ouverture qui s'est faite de manière à ne lire que les données
+                    de température des eaux de surface, de longitude et de latitude.  
+                </p>
+
+                <p>
+                    Après, les cartes ont pu être faites grâce à l'usage des librairies matplotlib.pyplot
+                    et cartopy.
+                </p>
+            </article>
+        </section>
+
+        <section id="résultats">
+            <h2>2. Mes cartes</h2>
+
+            <div class="container">
+                    <div>
+                        <figure>
+                            <img src="temperature_in_situ.png" alt="Titre : Mesure in situ de la température
+                            des eaux de surface le 15/09/2019">
+                            <figcaption>Titre : Mesures in situ de la température des eaux de surface
+                                le 15/09/2019
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <figure>
+                            <img src="temperature_satellite.png" alt="Titre : Mesure satellites de la température
+                            des eaux de surface le 15/09/2019">
+                            <figcaption>Titre : Mesures satellites de la température des eaux de surface
+                                le 15/09/2019
+                        </figure>
+                    </div>
+                    <div>
+                        <figure>
+                            <img src="temperature_modele_numerique.png" alt="Titre : Mesure de modele 
+                            numerique de la température des eaux de surface le 15/09/2019">
+                            <figcaption>Titre : Mesures de modele numerique de la température des eaux 
+                                de surface le 15/09/2019
+                        </figure>
+                    </div>
+                </div>
+        </section>
 
     </main>
     
